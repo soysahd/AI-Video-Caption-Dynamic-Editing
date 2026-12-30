@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #0a0a0f;
+    color: #f4f4f5;
+  }
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+/* Range slider polish */
+input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 5px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.14);
+  outline: none;
+}
+
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #ffe600;
+  cursor: pointer;
+  border: 2px solid #0a0a0f;
+  box-shadow: 0 0 0 1px rgba(255, 230, 0, 0.4);
+  transition: transform 0.12s ease;
+}
+
+input[type='range']::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+}
+
+input[type='range']::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #ffe600;
+  cursor: pointer;
+  border: 2px solid #0a0a0f;
+}
+
+/* Font utility helpers */
+.font-montserrat {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+}
+.font-anton {
+  font-family: 'Anton', sans-serif;
+  font-weight: 400;
+}
+.font-bebas {
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+}
+.font-inter-black {
+  font-family: 'Inter', sans-serif;
+  font-weight: 900;
+}
