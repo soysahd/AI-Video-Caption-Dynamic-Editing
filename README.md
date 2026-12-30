@@ -1,8 +1,24 @@
 # AI Video Caption & Dynamic Editing App (CaptionFlow AI)
 
+<p align="left">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=0a0a0f" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-Express-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Gemini%20API-Multimodal-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" />
+  <img src="https://img.shields.io/badge/FFmpeg-H.264%20%2F%20AAC-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+  <img src="https://img.shields.io/badge/yt--dlp-Transcript%20%26%20Clip-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="yt-dlp" />
+</p>
+
 Turn raw videos or YouTube links into **high-retention 9:16 vertical Reels/Shorts/TikToks** with AI-powered word-level captions, mixed-weight **Viral Motion Points** typography, floating keyword icons, and animated editorial step-card overlays — all burned directly into a downloadable MP4.
 
 > **Status:** Actively developed — more updates and pro editing features are coming soon!
+
+---
+
+## App Preview / Screenshots
+
+### Home & Dual-Mode Upload Studio
+![CaptionFlow AI Home Screen](./screenshots/home.png)
+*Choose between Manual Captioning or URL / Long Video → 60s Viral Reel with live backend, tool status, and Gemini model controls.*
 
 ---
 
